@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas for My Love ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Quicksand', 'Noto Sans Myanmar', sans-serif;
+  background: linear-gradient(180deg,#fff0f5,#fffafa,#fce4ec);
+  color: #85445f;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.snow {
+  position: fixed;
+  top: -20px;
+  color: white;
+  font-size: 18px;
+  animation: fall linear infinite;
+  pointer-events: none;
+  z-index: 5;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(360deg); }
+}
+
+header {
+  padding: 75px 20px 45px;
+}
+
+h1 {
+  font-size: 35px;
+  color: #d85c88;
+}
+
+.subtitle {
+  font-size: 15px;
+  line-height: 2;
+}
+
+.snowman {
+  font-size: 85px;
+  margin: 20px;
+  animation: bounce 2s infinite ease-in-out;
+}
+
+@keyframes bounce {
+  50% { transform: translateY(-12px); }
+}
+
+section {
+  padding: 35px 22px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 520px;
+  background: rgba(255,255,255,.85);
+  border-radius: 25px;
+  box-shadow: 0 8px 25px #e8a7bd40;
+}
+
+h2 {
+  color: #d85c88;
+  font-size: 23px;
+}
+
+p {
+  line-height: 2;
+  font-size: 15px;
+}
+
+button {
+  border: none;
+  background: #e77da0;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin: 10px;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+.letter {
+  text-align: left;
+  line-height: 2.2;
+}
+
+.final {
+  padding: 65px 20px 90px;
+}
+
+.final h1 {
+  font-size: 30px;
+  line-height: 1.8;
+}
+
+footer {
+  padding: 25px;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="snowman">☃️</div>
+  <p>🎄 Merry Christmas 🎄</p>
+  <h1>My Love ♡</h1>
+  <p class="subtitle">
+    To the person who makes my world warmer. <br>
+    This little Christmas surprise is just for you. 💗
+  </p>
+  <button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
+    Open Your Gift 🎁
+  </button>
+</header>
+
+<section>
+  <h2>🎵 A Song for You</h2>
+  <p>
+    This song reminds me of you. <br>
+    Let's listen to it together. ♡
+  </p>
+  <button onclick="window.open('https://www.youtube.com/results?search_query=Sia+Snowman+official+audio','_blank')">
+    Play Snowman – Sia ☃️
+  </button>
+  <p style="font-size:12px;">
+    Tap the button to listen on YouTube.
+  </p>
+</section>
+
+<section id="letter">
+  <h2>💌 A Little Love Letter</h2>
+  <div class="letter">
+    To my dearest My Love,
+
+    <p>
+      Merry Christmas, my baby. ❤️
+    </p>
+
+    <p>
+      I don't know how to describe how much you mean to me.
+      But I want you to know that having you in my life
+      is one of the sweetest things that has ever happened to me.
+    </p>
+
+    <p>
+      I don't just want to spend Christmas with you.
+      I want to spend ordinary days, difficult days,
+      happy moments and every little thing in between with you.
+    </p>
+
+    <p>
+      I want us to keep choosing each other,
+      growing together and staying beside each other
+      through every season of life.
+    </p>
+
+    <p>
+      Even if distance keeps us apart sometimes,
+      my heart will always find its way back to you.
+      I hope we can make many more Christmas memories together.
+    </p>
+
+    <p>
+      I don't need a perfect love story.
+      I just want a story where we are together,
+      holding on to each other and never giving up easily.
+    </p>
+
+    <p>
+      Thank you for being my favorite person.
+      I hope I can keep making you feel loved,
+      today and every day. ♡
+    </p>
+
+    <p style="text-align:right;">
+      Forever yours,<br>
+      Your girl ♡
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>🎁 One Little Promise</h2>
+  <p>
+    No matter how many Christmases come and go,
+    I hope we will still be celebrating them together.
+  </p>
+  <p>
+    More memories, more laughter,
+    more hugs and more years with you. ❤️
+  </p>
+</section>
+
+<div class="final">
+  <div class="snowman">☃️🎄</div>
+  <p>My favorite gift will always be you.</p>
+  <h1>
+    အများကြီးချစ်တယ်<br>
+    အသည်းလေး ♡
+  </h1>
+  <p>
+    I want to be with you, today,<br>
+    tomorrow and in all the Christmases to come. ❤️
+  </p>
+  <p>Forever and always. 💗</p>
+</div>
+
+<footer>
+  Made with all my love ♡<br>
+  Merry Christmas, My Love! 🎄
+</footer>
+
+<script>
+for (let i = 0; i < 35; i++) {
+  let snow = document.createElement('div');
+  snow.className = 'snow';
+  snow.innerHTML = '❄';
+  snow.style.left = Math.random() * 100 + 'vw';
+  snow.style.animationDuration = (5 + Math.random() * 8) + 's';
+  snow.style.animationDelay = Math.random() * 5 + 's';
+  document.body.appendChild(snow);
+}
+</script>
+
+</body>
+</html>
